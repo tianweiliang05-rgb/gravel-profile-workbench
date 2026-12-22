@@ -1,0 +1,2 @@
+imagegrains>=2.0,<3
+# imagegrains will install a compatible Cellpose-SAM stack (Cellpose 4.x+).

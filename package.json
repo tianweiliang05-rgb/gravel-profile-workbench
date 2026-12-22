@@ -1,0 +1,11 @@
+{
+  "name": "gravel-profile-workbench",
+  "version": "5.6.0",
+  "private": true,
+  "description": "剖面砾石分析工作台",
+  "scripts": {
+    "test": "node --test tests/apparent-matrix.test.cjs tests/bedding-roi.test.cjs tests/sieve-schemes.test.cjs tests/structure-method.test.cjs tests/measurements.test.cjs tests/custom-sieves.test.cjs",
+    "example": "node examples/check.cjs",
+    "test:ui": "node tests/profile-ui.test.cjs && node tests/structure-ui.test.cjs"
+  }
+}

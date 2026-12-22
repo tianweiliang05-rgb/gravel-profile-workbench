@@ -1,0 +1,14 @@
+{
+  "name": "剖面砾石分析工作台",
+  "version": "5.6.0",
+  "package": "gravel-profile-workbench",
+  "projectFormat": 7,
+  "features": [
+    "照片标定与多层位标注",
+    "砾石轮廓识别和校正",
+    "自定义筛分粒级",
+    "粒序与层理量测",
+    "野外记录与层位解释",
+    "逐层报告与结果表"
+  ]
+}
